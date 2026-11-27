@@ -1,0 +1,18 @@
+Web App/backend/.env
+Web App/backend/node_modules/
+Web App/backend/server_log.txt
+Web App/backend/*.log
+Web App/backend/password_hash.txt
+*.bak
+**/bin/
+**/obj/
+*.user
+*.rsuser
+*.rdl.data
+*.ispac
+Database/Database Insertion.sql
+Dashboards/*.pbix
+Dashboards/*.png
+Dashboards/*.PNG
+Dashboards/*.jpg
+Dashboards/*.JPG
