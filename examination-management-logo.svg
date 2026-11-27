@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="180" viewBox="0 0 720 180" role="img" aria-labelledby="title description">
+  <title id="title">Examination Management System</title>
+  <desc id="description">A graduation cap above a checked exam sheet, beside the project name.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#183746"/>
+      <stop offset="1" stop-color="#234a59"/>
+    </linearGradient>
+  </defs>
+  <rect width="720" height="180" rx="26" fill="url(#background)"/>
+  <rect x="18" y="18" width="144" height="144" rx="25" fill="#941f24"/>
+  <path d="M42 62 90 42l48 20-48 21-48-21Z" fill="#fff"/>
+  <path d="M59 73v17c17 14 45 14 62 0V73L90 87 59 73Z" fill="#f0f4f5"/>
+  <path d="M136 64v22" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="136" cy="91" r="5" fill="#f4c66a"/>
+  <rect x="57" y="103" width="66" height="43" rx="7" fill="#fff"/>
+  <path d="m69 119 4 4 7-8M87 119h24M69 134l4 4 7-8M87 134h18" fill="none" stroke="#234a59" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="194" y="82" fill="#fff" font-family="Segoe UI, Arial, sans-serif" font-size="37" font-weight="700" letter-spacing="1.2">EXAMINATION</text>
+  <rect x="196" y="101" width="76" height="4" rx="2" fill="#f4c66a"/>
+  <text x="194" y="138" fill="#d7e4e8" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="600" letter-spacing="2.2">MANAGEMENT SYSTEM</text>
+</svg>
